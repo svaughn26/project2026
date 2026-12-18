@@ -1,0 +1,14 @@
+﻿.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Keep database credentials private
+App.config
+**/App.config
+*.exe.config
+
+# Local secrets
+.env
+.env.*
