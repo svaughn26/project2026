@@ -42,5 +42,4 @@ from version control.
 Shardai Vaughn
 
 ## Project
-
-project2026
+Patient Medical Records System built with C# Windows Forms and MySQL.
