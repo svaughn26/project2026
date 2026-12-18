@@ -92,7 +92,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include=".gitignore.cs" />
     <Compile Include="GeneralMedicalHistoryForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -117,6 +116,18 @@
     <Compile Include="PatientDemographicsForm.Designer.cs">
       <DependentUpon>PatientDemographicsForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="PatientMedicationsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PatientMedicationsForm.Designer.cs">
+      <DependentUpon>PatientMedicationsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PatientProcedureForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PatientProcedureForm.Designer.cs">
+      <DependentUpon>PatientProcedureForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="ProblemsListForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -140,6 +151,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="PatientDemographicsForm.resx">
       <DependentUpon>PatientDemographicsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PatientMedicationsForm.resx">
+      <DependentUpon>PatientMedicationsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PatientProcedureForm.resx">
+      <DependentUpon>PatientProcedureForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ProblemsListForm.resx">
       <DependentUpon>ProblemsListForm.cs</DependentUpon>

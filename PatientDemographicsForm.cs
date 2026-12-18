@@ -25,6 +25,9 @@ namespace Project2026
         public PatientDemographicsForm(int selectedPatientID)
         {
             InitializeComponent();
+            CreateProceduresButton();
+            CreateMedicationsButton();
+
             Button btnSelectPatient = new Button();
 
             btnSelectPatient.Name = "btnSelectPatient";
@@ -79,6 +82,7 @@ namespace Project2026
 
             SetMode("View");
         }
+        
 
         private void LoadPatientInformation()
         {
@@ -206,7 +210,60 @@ namespace Project2026
             btnUndo.Enabled = editing;
             btnDelete.Enabled = !editing && patientID > 0;
         }
-        
+        private void CreateMedicationsButton()
+        {
+            Button btnMedications = new Button();
+
+            btnMedications.Name = "btnMedications";
+            btnMedications.Text = "PATIENT MEDICATIONS";
+
+            btnMedications.Size = new Size(190, 45);
+            btnMedications.Location = new Point(20, 500);
+
+            btnMedications.BackColor = Color.FromArgb(65, 75, 85);
+            btnMedications.ForeColor = Color.White;
+            btnMedications.FlatStyle = FlatStyle.Flat;
+
+            btnMedications.Click += (sender, e) =>
+            {
+                using (PatientMedicationsForm form =
+                    new PatientMedicationsForm())
+                {
+                    form.ShowDialog(this);
+                }
+            };
+
+            this.Controls.Add(btnMedications);
+            btnMedications.BringToFront();
+        }
+        private void CreateProceduresButton()
+        {
+            Button btnProcedures = new Button();
+
+            btnProcedures.Name = "btnProcedures";
+            btnProcedures.Text = "PATIENT PROCEDURES";
+
+            btnProcedures.Size = new Size(190, 45);
+            btnProcedures.Location = new Point(220, 500);
+
+            btnProcedures.BackColor = Color.FromArgb(65, 75, 85);
+            btnProcedures.ForeColor = Color.White;
+            btnProcedures.FlatStyle = FlatStyle.Flat;
+
+            btnProcedures.Click += (sender, e) =>
+            {
+                using (PatientProcedureForm form =
+                    new PatientProcedureForm())
+                {
+                    form.ShowDialog(this);
+                }
+            };
+
+            this.Controls.Add(btnProcedures);
+            btnProcedures.BringToFront();
+        }
+
+
         private void btnAdd_Click(object sender, EventArgs e)
         {
             txtPatientID.Clear();
